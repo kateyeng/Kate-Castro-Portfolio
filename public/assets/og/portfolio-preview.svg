@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f3efe8"/>
+  <path d="M0 0h1200v30H0zm0 600h1200v30H0z" fill="#781b20"/>
+  <path d="M70 85h1060M70 545h1060" stroke="#111" stroke-width="2"/>
+  <text x="70" y="145" fill="#781b20" font-family="monospace" font-size="20" letter-spacing="4">PORTFOLIO / 2026—2027</text>
+  <text x="65" y="350" fill="#111" font-family="Impact, sans-serif" font-size="160" letter-spacing="-4">KATE</text>
+  <text x="490" y="350" fill="#781b20" font-family="Impact, sans-serif" font-size="160" letter-spacing="-4">CASTRO</text>
+  <text x="70" y="430" fill="#111" font-family="monospace" font-size="24" letter-spacing="3">IT STUDENT / CREATIVE THINKER / PROBLEM SOLVER</text>
+  <text x="70" y="520" fill="#781b20" font-family="Georgia, serif" font-size="42" font-style="italic">The creative side of technology.</text>
+  <circle cx="1080" cy="105" r="34" fill="#c83232"/>
+</svg>

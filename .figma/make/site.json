@@ -1,0 +1,10 @@
+{
+  "description": "Explore Kate Castro’s portfolio of IT projects, experience, skills, and education, helping recruiters and collaborators discover her work and connect with her.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
